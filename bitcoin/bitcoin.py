@@ -1,10 +1,11 @@
 ### Bitcoin Price Index ###
 import sys
 import requests
+import json
 
 
 def main():
-    if (sys.argv) != 2:
+    if len(sys.argv) != 2:
         sys.exit("Usage: bitcoin.py <float>")
     
     API_key = "REMOVED"
