@@ -10,6 +10,7 @@ def main():
     
     API_key = "REMOVED"
     response = requests.get("https://rest.coincap.io/v3/assets/bitcoin?apiKey=" + API_key)
+    
     o = response.json()
     for data in o["data"]:
         print(data["priceUsd"])
