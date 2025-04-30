@@ -9,6 +9,8 @@ def main():
     
     API_key = "REMOVED"
     response = requests.get("https://rest.coincap.io/v3/assets/bitcoin?apiKey=" + API_key)
+    
+    print(f"${amount:,.4f}")
         
 if __name__ == "__main__":
     main()
