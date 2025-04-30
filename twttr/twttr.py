@@ -2,10 +2,10 @@
 
 def main():
     text = input("Input: ")
-    removed_vowels = remove(text)
+    removed_vowels = shorten(text)
     print(f"Output: {removed_vowels}")
 
-def remove(text):
+def shorten(text):
     vowels = ["A", "E", "I", "O", "U", "a", "e", "i", "o", "u"]
     for i in vowels:
         text = text.replace(i, "")
