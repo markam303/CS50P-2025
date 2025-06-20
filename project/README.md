@@ -1,6 +1,6 @@
 # Todo List Application
 
-#### Video Demo: [UPLOAD YOUR DEMO LINK HERE]
+#### Video Demo: https://youtu.be/BbtfzUMcw8A
 
 ## Description
 A command-line Todo List application built with Python that demonstrates advanced programming concepts including object-oriented design, security validation, and comprehensive testing. This project showcases proper software engineering practices with clean architecture, input sanitization, and robust error handling.
